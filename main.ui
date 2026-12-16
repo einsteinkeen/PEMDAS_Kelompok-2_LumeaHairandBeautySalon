@@ -1,0 +1,1774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>LumeaApp</class>
+<widget class="QWidget" name="LumeaApp">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1440</width><height>1024</height></rect></property>
+<property name="windowTitle"><string>LUMEA Beauty &amp; Hair Studio Salon</string></property>
+<widget class="QStackedWidget" name="stack">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1440</width><height>1024</height></rect></property>
+<property name="currentIndex"><number>0</number></property>
+<widget class="QWidget" name="pageRegistrasi">
+<property name="styleSheet"><string notr="true">QWidget#pageRegistrasi{background-color:#faf0e8;}</string></property>
+<widget class="QFrame" name="regCard">
+<property name="geometry"><rect><x>260</x><y>236</y><width>1023</width><height>565</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#regCard{background-color:#fbf3ee;border:1px solid #efdcd3;border-radius:40px;}</string></property>
+</widget>
+<widget class="QFrame" name="regPanel">
+<property name="geometry"><rect><x>260</x><y>236</y><width>427</width><height>563</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#regPanel{background-color:#45222f;border:none;border-radius:40px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblRegLogo">
+<property name="geometry"><rect><x>260</x><y>450</y><width>427</width><height>100</height></rect></property>
+<property name="text"><string>LUMEA</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblRegLogo{color:#f5e6dc;font-size:72px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblRegLogoSub">
+<property name="geometry"><rect><x>260</x><y>540</y><width>427</width><height>24</height></rect></property>
+<property name="text"><string>beauty and hair studio</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblRegLogoSub{color:#f5e6dc;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;letter-spacing:5px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblRegLogoSalon">
+<property name="geometry"><rect><x>260</x><y>562</y><width>427</width><height>24</height></rect></property>
+<property name="text"><string>salon</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblRegLogoSalon{color:#f5e6dc;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;letter-spacing:8px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblRegTitle">
+<property name="geometry"><rect><x>715</x><y>282</y><width>540</width><height>64</height></rect></property>
+<property name="text"><string>Daftar Akun</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblRegTitle{color:#3a2330;font-size:46px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblRegSub">
+<property name="geometry"><rect><x>715</x><y>342</y><width>540</width><height>32</height></rect></property>
+<property name="text"><string>Buat akun untuk menikmati layanan LUMEA</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblRegSub{color:#3a2330;font-size:20px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLineEdit" name="inNama">
+<property name="geometry"><rect><x>770</x><y>386</y><width>470</width><height>62</height></rect></property>
+<property name="placeholderText"><string>Nama Lengkap</string></property>
+<property name="styleSheet"><string notr="true">QLineEdit#inNama{background-color:#ffffff;border:1px solid #eadad3;border-radius:31px;padding-left:66px;padding-right:20px;font-size:19px;color:#2b1a22;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QLineEdit#inNama:focus{border:1px solid #8a3b5a;}</string></property>
+</widget>
+<widget class="QLineEdit" name="inEmail">
+<property name="geometry"><rect><x>770</x><y>493</y><width>470</width><height>62</height></rect></property>
+<property name="placeholderText"><string>Email</string></property>
+<property name="styleSheet"><string notr="true">QLineEdit#inEmail{background-color:#ffffff;border:1px solid #eadad3;border-radius:31px;padding-left:66px;padding-right:20px;font-size:19px;color:#2b1a22;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QLineEdit#inEmail:focus{border:1px solid #8a3b5a;}</string></property>
+</widget>
+<widget class="QLineEdit" name="inHp">
+<property name="geometry"><rect><x>770</x><y>600</y><width>470</width><height>62</height></rect></property>
+<property name="placeholderText"><string>Nomor HP</string></property>
+<property name="styleSheet"><string notr="true">QLineEdit#inHp{background-color:#ffffff;border:1px solid #eadad3;border-radius:31px;padding-left:66px;padding-right:20px;font-size:19px;color:#2b1a22;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QLineEdit#inHp:focus{border:1px solid #8a3b5a;}</string></property>
+</widget>
+<widget class="QLabel" name="icoNama">
+<property name="geometry"><rect><x>790</x><y>400</y><width>34</width><height>34</height></rect></property>
+<property name="text"><string>👤</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoNama{color:#4a1d3a;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="icoEmail">
+<property name="geometry"><rect><x>790</x><y>507</y><width>34</width><height>34</height></rect></property>
+<property name="text"><string>✉</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoEmail{color:#4a1d3a;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="icoHp">
+<property name="geometry"><rect><x>790</x><y>614</y><width>34</width><height>34</height></rect></property>
+<property name="text"><string>📞</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoHp{color:#4a1d3a;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnDaftar">
+<property name="geometry"><rect><x>770</x><y>692</y><width>470</width><height>62</height></rect></property>
+<property name="text"><string>Daftar Akun</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnDaftar{background-color:#4a1d3a;color:#ffffff;border:none;border-radius:31px;font-size:26px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnDaftar:hover{background-color:#5f2c49;}QPushButton#btnDaftar:disabled{background-color:#bba7b1;}</string></property>
+</widget>
+<widget class="QLabel" name="lblRegError">
+<property name="geometry"><rect><x>770</x><y>760</y><width>470</width><height>28</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblRegError{color:#b3261e;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QWidget" name="pageBeranda">
+<property name="styleSheet"><string notr="true">QWidget#pageBeranda{background-color:#faf0e8;}</string></property>
+<widget class="QLabel" name="lblSubtitle">
+<property name="geometry"><rect><x>87</x><y>140</y><width>600</width><height>36</height></rect></property>
+<property name="text"><string>BEAUTY &amp; HAIR STUDIO SALON</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblSubtitle{color:#8a5560;font-size:20px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;letter-spacing:1px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblHeadline">
+<property name="geometry"><rect><x>87</x><y>180</y><width>760</width><height>400</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:125%"&gt;A little care, a&lt;br/&gt;timeless&lt;br/&gt;beauty.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblHeadline{color:#4a2a36;font-size:92px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblBow">
+<property name="geometry"><rect><x>1026</x><y>110</y><width>400</width><height>793</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblBow{color:#2b1a22;font-size:18px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblLayanan">
+<property name="geometry"><rect><x>25</x><y>583</y><width>320</width><height>36</height></rect></property>
+<property name="text"><string>Layanan Informasi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLayanan{color:#2b1a22;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnCardHaircut">
+<property name="geometry"><rect><x>20</x><y>641</y><width>252</width><height>104</height></rect></property>
+<property name="text"><string>Haircut</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnCardHaircut{background-color:#ffffff;border:none;border-radius:22px;padding-left:76px;text-align:left;font-size:30px;font-family:"Playfair Display","Georgia","Times New Roman",serif;color:#2b1a22;}QPushButton#btnCardHaircut:hover{background-color:#fff6f1;}</string></property>
+</widget>
+<widget class="QLabel" name="icoCardHaircut">
+<property name="geometry"><rect><x>30</x><y>667</y><width>52</width><height>52</height></rect></property>
+<property name="text"><string>✂</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoCardHaircut{color:#4a1d3a;font-size:26px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:10px;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnCardColoring">
+<property name="geometry"><rect><x>289</x><y>641</y><width>252</width><height>104</height></rect></property>
+<property name="text"><string>Coloring</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnCardColoring{background-color:#ffffff;border:none;border-radius:22px;padding-left:76px;text-align:left;font-size:30px;font-family:"Playfair Display","Georgia","Times New Roman",serif;color:#2b1a22;}QPushButton#btnCardColoring:hover{background-color:#fff6f1;}</string></property>
+</widget>
+<widget class="QLabel" name="icoCardColoring">
+<property name="geometry"><rect><x>299</x><y>667</y><width>52</width><height>52</height></rect></property>
+<property name="text"><string>💧</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoCardColoring{color:#4a1d3a;font-size:26px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:10px;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnCardCreambath">
+<property name="geometry"><rect><x>557</x><y>641</y><width>252</width><height>104</height></rect></property>
+<property name="text"><string>Creambath</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnCardCreambath{background-color:#ffffff;border:none;border-radius:22px;padding-left:76px;text-align:left;font-size:30px;font-family:"Playfair Display","Georgia","Times New Roman",serif;color:#2b1a22;}QPushButton#btnCardCreambath:hover{background-color:#fff6f1;}</string></property>
+</widget>
+<widget class="QLabel" name="icoCardCreambath">
+<property name="geometry"><rect><x>567</x><y>667</y><width>52</width><height>52</height></rect></property>
+<property name="text"><string>✿</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoCardCreambath{color:#4a1d3a;font-size:26px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:10px;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnCardManicure">
+<property name="geometry"><rect><x>824</x><y>641</y><width>252</width><height>104</height></rect></property>
+<property name="text"><string>Manicure</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnCardManicure{background-color:#ffffff;border:none;border-radius:22px;padding-left:76px;text-align:left;font-size:30px;font-family:"Playfair Display","Georgia","Times New Roman",serif;color:#2b1a22;}QPushButton#btnCardManicure:hover{background-color:#fff6f1;}</string></property>
+</widget>
+<widget class="QLabel" name="icoCardManicure">
+<property name="geometry"><rect><x>834</x><y>667</y><width>52</width><height>52</height></rect></property>
+<property name="text"><string>✦</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoCardManicure{color:#4a1d3a;font-size:26px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJamBuka">
+<property name="geometry"><rect><x>140</x><y>810</y><width>420</width><height>40</height></rect></property>
+<property name="text"><string>Jam Buka : 09,00 – 21.00 WIB</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJamBuka{color:#1f1217;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblKontakTitle">
+<property name="geometry"><rect><x>678</x><y>810</y><width>100</width><height>40</height></rect></property>
+<property name="text"><string>Kontak</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblKontakTitle{color:#1f1217;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblKontak">
+<property name="geometry"><rect><x>782</x><y>810</y><width>320</width><height>40</height></rect></property>
+<property name="text"><string>: 0812 4451 7546</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblKontak{color:#1f1217;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QWidget" name="pageHaircut">
+<property name="styleSheet"><string notr="true">QWidget#pageHaircut{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="icoTtlHaircut">
+<property name="geometry"><rect><x>22</x><y>99</y><width>66</width><height>66</height></rect></property>
+<property name="text"><string>✂</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoTtlHaircut{color:#4a1d3a;font-size:34px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblTtlHaircut">
+<property name="geometry"><rect><x>107</x><y>92</y><width>700</width><height>80</height></rect></property>
+<property name="text"><string>Haircut</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblTtlHaircut{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="hcPanelKiri">
+<property name="geometry"><rect><x>55</x><y>185</y><width>646</width><height>803</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#hcPanelKiri{background-color:#a06b7c;border:none;border-radius:34px;}</string></property>
+</widget>
+<widget class="QFrame" name="hcInnerKiri">
+<property name="geometry"><rect><x>78</x><y>205</y><width>606</width><height>752</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#hcInnerKiri{background-color:#fdf4f1;border:none;border-radius:22px;}</string></property>
+</widget>
+<widget class="QFrame" name="hcPanelKanan">
+<property name="geometry"><rect><x>747</x><y>185</y><width>632</width><height>803</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#hcPanelKanan{background-color:#a06b7c;border:none;border-radius:34px;}</string></property>
+</widget>
+<widget class="QFrame" name="hcInnerKanan">
+<property name="geometry"><rect><x>766</x><y>205</y><width>589</width><height>745</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#hcInnerKanan{background-color:#fdf4f1;border:none;border-radius:22px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg0">
+<property name="geometry"><rect><x>118</x><y>215</y><width>260</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg0{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill0">
+<property name="geometry"><rect><x>184</x><y>413</y><width>128</width><height>32</height></rect></property>
+<property name="text"><string>Butterfly Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill0{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg1">
+<property name="geometry"><rect><x>387</x><y>215</y><width>260</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg1{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill1">
+<property name="geometry"><rect><x>468</x><y>413</y><width>98</width><height>32</height></rect></property>
+<property name="text"><string>Layer Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill1{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg2">
+<property name="geometry"><rect><x>118</x><y>460</y><width>260</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg2{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill2">
+<property name="geometry"><rect><x>191</x><y>658</y><width>113</width><height>32</height></rect></property>
+<property name="text"><string>Feather Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill2{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg3">
+<property name="geometry"><rect><x>387</x><y>460</y><width>260</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg3{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill3">
+<property name="geometry"><rect><x>430</x><y>658</y><width>174</width><height>32</height></rect></property>
+<property name="text"><string>Face Framing Layers</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill3{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg4">
+<property name="geometry"><rect><x>118</x><y>705</y><width>260</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg4{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill4">
+<property name="geometry"><rect><x>173</x><y>885</y><width>150</width><height>50</height></rect></property>
+<property name="text"><string>Curtain Bangs with Layers</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill4{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg5">
+<property name="geometry"><rect><x>387</x><y>705</y><width>260</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg5{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill5">
+<property name="geometry"><rect><x>483</x><y>903</y><width>68</width><height>32</height></rect></property>
+<property name="text"><string>U-Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill5{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg6">
+<property name="geometry"><rect><x>828</x><y>221</y><width>226</width><height>237</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg6{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill6">
+<property name="geometry"><rect><x>869</x><y>418</y><width>144</width><height>32</height></rect></property>
+<property name="text"><string>Blunt Cut (Lob)</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill6{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg7">
+<property name="geometry"><rect><x>1062</x><y>221</y><width>226</width><height>237</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg7{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill7">
+<property name="geometry"><rect><x>1130</x><y>418</y><width>90</width><height>32</height></rect></property>
+<property name="text"><string>Wavy Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill7{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg8">
+<property name="geometry"><rect><x>828</x><y>462</y><width>226</width><height>237</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg8{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill8">
+<property name="geometry"><rect><x>896</x><y>659</y><width>90</width><height>32</height></rect></property>
+<property name="text"><string>Shag Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill8{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg9">
+<property name="geometry"><rect><x>1062</x><y>462</y><width>226</width><height>237</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg9{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill9">
+<property name="geometry"><rect><x>1092</x><y>659</y><width>166</width><height>32</height></rect></property>
+<property name="text"><string>Bob Cut with Bangs</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill9{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg10">
+<property name="geometry"><rect><x>828</x><y>703</y><width>226</width><height>237</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg10{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill10">
+<property name="geometry"><rect><x>880</x><y>900</y><width>121</width><height>32</height></rect></property>
+<property name="text"><string>Straight Cut</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill10{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcImg11">
+<property name="geometry"><rect><x>1062</x><y>703</y><width>226</width><height>237</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcImg11{color:#8a5560;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#e6d2cb;border-radius:14px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcPill11">
+<property name="geometry"><rect><x>1118</x><y>900</y><width>113</width><height>32</height></rect></property>
+<property name="text"><string>Stacked Bob</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#hcPill11{color:#4a2a36;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:#f6e6e0;border:1px solid #dcc3ba;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="hcCollageKiri">
+<property name="geometry"><rect><x>55</x><y>185</y><width>646</width><height>803</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcCollageKiri{color:#2b1a22;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="hcCollageKanan">
+<property name="geometry"><rect><x>747</x><y>185</y><width>632</width><height>803</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#hcCollageKanan{color:#2b1a22;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QWidget" name="pageColoring">
+<property name="styleSheet"><string notr="true">QWidget#pageColoring{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="icoTtlColoring">
+<property name="geometry"><rect><x>22</x><y>99</y><width>66</width><height>66</height></rect></property>
+<property name="text"><string>💧</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoTtlColoring{color:#4a1d3a;font-size:34px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblTtlColoring">
+<property name="geometry"><rect><x>107</x><y>92</y><width>700</width><height>80</height></rect></property>
+<property name="text"><string>Coloring</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblTtlColoring{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="colCard_retouch">
+<property name="geometry"><rect><x>27</x><y>212</y><width>648</width><height>357</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#colCard_retouch{background-color:#ecd3ca;border:none;border-radius:30px;}</string></property>
+<widget class="QLabel" name="colTitle_retouch">
+<property name="geometry"><rect><x>33</x><y>16</y><width>580</width><height>60</height></rect></property>
+<property name="text"><string>Retouch Akar</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colTitle_retouch{color:#3a2330;font-size:40px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="colImg_retouch">
+<property name="geometry"><rect><x>27</x><y>92</y><width>238</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colImg_retouch{color:#8a5560;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#d9b9ad;border-radius:18px;}</string></property>
+</widget>
+<widget class="QLabel" name="colDesc_retouch">
+<property name="geometry"><rect><x>291</x><y>94</y><width>335</width><height>240</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:150%"&gt;Retouch Akar adalah layanan pewarnaan pada akar rambut yang mulai tumbuh untuk menyamarkan perbedaan warna, sehingga rambut kembali terlihat merata, segar, dan terawat.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#colDesc_retouch{color:#2b1a22;font-size:18px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QFrame" name="colCard_full">
+<property name="geometry"><rect><x>754</x><y>212</y><width>648</width><height>357</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#colCard_full{background-color:#ecd3ca;border:none;border-radius:30px;}</string></property>
+<widget class="QLabel" name="colTitle_full">
+<property name="geometry"><rect><x>33</x><y>16</y><width>580</width><height>60</height></rect></property>
+<property name="text"><string>Full coloring</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colTitle_full{color:#3a2330;font-size:40px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="colImg_full">
+<property name="geometry"><rect><x>27</x><y>92</y><width>238</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colImg_full{color:#8a5560;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#d9b9ad;border-radius:18px;}</string></property>
+</widget>
+<widget class="QLabel" name="colDesc_full">
+<property name="geometry"><rect><x>291</x><y>94</y><width>335</width><height>240</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:150%"&gt;layanan pewarnaan seluruh rambut menggunakan satu pilihan warna untuk memberikan tampilan baru yang lebih merata, segar, dan menawan.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#colDesc_full{color:#2b1a22;font-size:18px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QFrame" name="colCard_highlight">
+<property name="geometry"><rect><x>27</x><y>617</y><width>648</width><height>357</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#colCard_highlight{background-color:#ecd3ca;border:none;border-radius:30px;}</string></property>
+<widget class="QLabel" name="colTitle_highlight">
+<property name="geometry"><rect><x>33</x><y>16</y><width>580</width><height>60</height></rect></property>
+<property name="text"><string>Highlight</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colTitle_highlight{color:#3a2330;font-size:40px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="colImg_highlight">
+<property name="geometry"><rect><x>27</x><y>92</y><width>238</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colImg_highlight{color:#8a5560;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#d9b9ad;border-radius:18px;}</string></property>
+</widget>
+<widget class="QLabel" name="colDesc_highlight">
+<property name="geometry"><rect><x>291</x><y>94</y><width>335</width><height>240</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:150%"&gt;layanan pewarnaan dengan memberikan sentuhan warna pada beberapa bagian rambut untuk menciptakan dimensi, efek terang, dan tampilan rambut yang lebih berdimensi serta menarik.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#colDesc_highlight{color:#2b1a22;font-size:18px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QFrame" name="colCard_balayage">
+<property name="geometry"><rect><x>754</x><y>617</y><width>648</width><height>357</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#colCard_balayage{background-color:#ecd3ca;border:none;border-radius:30px;}</string></property>
+<widget class="QLabel" name="colTitle_balayage">
+<property name="geometry"><rect><x>33</x><y>16</y><width>580</width><height>60</height></rect></property>
+<property name="text"><string>Balayage</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colTitle_balayage{color:#3a2330;font-size:40px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="colImg_balayage">
+<property name="geometry"><rect><x>27</x><y>92</y><width>238</width><height>238</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#colImg_balayage{color:#8a5560;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#d9b9ad;border-radius:18px;}</string></property>
+</widget>
+<widget class="QLabel" name="colDesc_balayage">
+<property name="geometry"><rect><x>291</x><y>94</y><width>335</width><height>240</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:150%"&gt;teknik pewarnaan rambut dengan mengaplikasikan warna pada bagian tertentu secara bertahap. Hasilnya memberikan perpaduan warna yang terlihat alami, lembut, dan membuat rambut tampak lebih berdimensi.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#colDesc_balayage{color:#2b1a22;font-size:18px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+</widget>
+</widget>
+<widget class="QWidget" name="pageCreambath">
+<property name="styleSheet"><string notr="true">QWidget#pageCreambath{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="icoTtlCreambath">
+<property name="geometry"><rect><x>22</x><y>99</y><width>66</width><height>66</height></rect></property>
+<property name="text"><string>✿</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoTtlCreambath{color:#4a1d3a;font-size:34px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblTtlCreambath">
+<property name="geometry"><rect><x>107</x><y>92</y><width>700</width><height>80</height></rect></property>
+<property name="text"><string>Creambath</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblTtlCreambath{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="cbPanel">
+<property name="geometry"><rect><x>55</x><y>186</y><width>1332</width><height>704</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#cbPanel{background-color:#ecd3ca;border:none;border-radius:30px;}</string></property>
+</widget>
+<widget class="QLabel" name="cbImg">
+<property name="geometry"><rect><x>100</x><y>231</y><width>492</width><height>616</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#cbImg{color:#8a5560;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#d9b9ad;border-radius:24px;}</string></property>
+</widget>
+<widget class="QLabel" name="cbText">
+<property name="geometry"><rect><x>642</x><y>222</y><width>690</width><height>560</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:180%"&gt;Luxury Creambath merupakan perawatan rambut premium yang memberikan pengalaman relaksasi sekaligus perawatan menyeluruh. Perawatan ini meliputi creambath dengan krim pilihan, pijat kepala dan bahu, steaming, penggunaan hair vitamin dan hair tonic, serta blow dry. Cocok untuk kamu yang ingin memanjakan diri sekaligus menjaga rambut agar tetap lembut, sehat, dan terawat.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#cbText{color:#3a2330;font-size:32px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QWidget" name="pageManicure">
+<property name="styleSheet"><string notr="true">QWidget#pageManicure{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="icoTtlManicure">
+<property name="geometry"><rect><x>22</x><y>99</y><width>66</width><height>66</height></rect></property>
+<property name="text"><string>✦</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoTtlManicure{color:#4a1d3a;font-size:34px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:12px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblTtlManicure">
+<property name="geometry"><rect><x>107</x><y>92</y><width>700</width><height>80</height></rect></property>
+<property name="text"><string>Manicure</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblTtlManicure{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="mnPanel">
+<property name="geometry"><rect><x>53</x><y>202</y><width>1332</width><height>706</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#mnPanel{background-color:#ecd3ca;border:none;border-radius:30px;}</string></property>
+</widget>
+<widget class="QLabel" name="mnImg">
+<property name="geometry"><rect><x>76</x><y>302</y><width>749</width><height>499</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#mnImg{color:#8a5560;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#d9b9ad;border-radius:24px;}</string></property>
+</widget>
+<widget class="QLabel" name="mnText">
+<property name="geometry"><rect><x>847</x><y>252</y><width>520</width><height>560</height></rect></property>
+<property name="text"><string>&lt;p style="line-height:180%"&gt;Luxury Manicure merupakan perawatan kuku tangan premium yang memberikan pengalaman relaksasi sekaligus perawatan menyeluruh. Perawatan ini meliputi pembersihan kuku, pemotongan dan pembentukan kuku, perawatan kutikula, eksfoliasi, pijat lembut pada tangan, serta aplikasi nail polish pilihan. Cocok untuk kamu yang ingin mempercantik tampilan kuku sekaligus menjaga tangan agar tetap bersih, lembut, dan terawat.&lt;/p&gt;</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#mnText{color:#3a2330;font-size:29px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<widget class="QWidget" name="pageLayanan">
+<property name="styleSheet"><string notr="true">QWidget#pageLayanan{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="lblLyTitle">
+<property name="geometry"><rect><x>104</x><y>85</y><width>800</width><height>76</height></rect></property>
+<property name="text"><string>Pilih layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLyTitle{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblLySub">
+<property name="geometry"><rect><x>104</x><y>160</y><width>800</width><height>40</height></rect></property>
+<property name="text"><string>Pilih layanan atau paket yang kamu inginkan.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLySub{color:#2b1a22;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="lyLine0">
+<property name="geometry"><rect><x>219</x><y>231</y><width>98</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lyLine0{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QFrame" name="lyLine1">
+<property name="geometry"><rect><x>496</x><y>231</y><width>93</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lyLine1{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QFrame" name="lyLine2">
+<property name="geometry"><rect><x>742</x><y>231</y><width>107</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lyLine2{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lyCircle0">
+<property name="geometry"><rect><x>102</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>1</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyCircle0{color:#ffffff;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#4a1d3a;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyStepTxt0">
+<property name="geometry"><rect><x>139</x><y>217</y><width>94</width><height>30</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyStepTxt0{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyCircle1">
+<property name="geometry"><rect><x>327</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>2</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyCircle1{color:#4a1d3a;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyStepTxt1">
+<property name="geometry"><rect><x>368</x><y>217</y><width>142</width><height>30</height></rect></property>
+<property name="text"><string>Tanggal &amp; sesi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyStepTxt1{color:#7b6670;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyCircle2">
+<property name="geometry"><rect><x>599</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>3</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyCircle2{color:#4a1d3a;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyStepTxt2">
+<property name="geometry"><rect><x>638</x><y>217</y><width>118</width><height>30</height></rect></property>
+<property name="text"><string>Pembayaran</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyStepTxt2{color:#7b6670;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyCircle3">
+<property name="geometry"><rect><x>859</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>4</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyCircle3{color:#4a1d3a;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lyStepTxt3">
+<property name="geometry"><rect><x>897</x><y>217</y><width>146</width><height>30</height></rect></property>
+<property name="text"><string>Nomor antrean</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lyStepTxt3{color:#7b6670;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lblLySection">
+<property name="geometry"><rect><x>104</x><y>270</y><width>500</width><height>40</height></rect></property>
+<property name="text"><string>Daftar layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLySection{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblLyNote">
+<property name="geometry"><rect><x>104</x><y>312</y><width>880</width><height>26</height></rect></property>
+<property name="text"><string>Durasi beberapa layanan dijumlahkan, lalu dibulatkan ke sesi 1 jam. Maksimal 3 pelanggan per sesi.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLyNote{color:#6e5b62;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_0">
+<property name="geometry"><rect><x>104</x><y>355</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_0{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_0:hover{border:1px solid #c9a3b0;}QPushButton#svc_0:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc0_name">
+<property name="geometry"><rect><x>122</x><y>369</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Haircut</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc0_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc0_dur">
+<property name="geometry"><rect><x>122</x><y>409</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 45 mnt</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc0_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc0_price">
+<property name="geometry"><rect><x>122</x><y>435</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 85.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc0_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_1">
+<property name="geometry"><rect><x>404</x><y>355</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_1{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_1:hover{border:1px solid #c9a3b0;}QPushButton#svc_1:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc1_name">
+<property name="geometry"><rect><x>422</x><y>369</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Pewarnaan – Retouch Akar</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc1_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc1_dur">
+<property name="geometry"><rect><x>422</x><y>409</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 1,5 jam</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc1_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc1_price">
+<property name="geometry"><rect><x>422</x><y>435</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 350.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc1_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_2">
+<property name="geometry"><rect><x>704</x><y>355</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_2{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_2:hover{border:1px solid #c9a3b0;}QPushButton#svc_2:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc2_name">
+<property name="geometry"><rect><x>722</x><y>369</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Pewarnaan – Full coloring</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc2_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc2_dur">
+<property name="geometry"><rect><x>722</x><y>409</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 3 jam</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc2_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc2_price">
+<property name="geometry"><rect><x>722</x><y>435</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 750.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc2_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_3">
+<property name="geometry"><rect><x>104</x><y>495</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_3{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_3:hover{border:1px solid #c9a3b0;}QPushButton#svc_3:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc3_name">
+<property name="geometry"><rect><x>122</x><y>509</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Pewarnaan – Highlight</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc3_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc3_dur">
+<property name="geometry"><rect><x>122</x><y>549</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 2,5 jam</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc3_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc3_price">
+<property name="geometry"><rect><x>122</x><y>575</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 650.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc3_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_4">
+<property name="geometry"><rect><x>404</x><y>495</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_4{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_4:hover{border:1px solid #c9a3b0;}QPushButton#svc_4:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc4_name">
+<property name="geometry"><rect><x>422</x><y>509</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Pewarnaan – Balayage</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc4_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc4_dur">
+<property name="geometry"><rect><x>422</x><y>549</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 3 jam</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc4_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc4_price">
+<property name="geometry"><rect><x>422</x><y>575</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 850.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc4_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_5">
+<property name="geometry"><rect><x>704</x><y>495</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_5{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_5:hover{border:1px solid #c9a3b0;}QPushButton#svc_5:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc5_name">
+<property name="geometry"><rect><x>722</x><y>509</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Creambath</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc5_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc5_dur">
+<property name="geometry"><rect><x>722</x><y>549</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 30 mnt</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc5_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc5_price">
+<property name="geometry"><rect><x>722</x><y>575</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 120.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc5_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="svc_6">
+<property name="geometry"><rect><x>104</x><y>635</y><width>280</width><height>120</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#svc_6{background-color:#ffffff;border:1px solid #eadad3;border-radius:22px;}QPushButton#svc_6:hover{border:1px solid #c9a3b0;}QPushButton#svc_6:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc6_name">
+<property name="geometry"><rect><x>122</x><y>649</y><width>250</width><height>34</height></rect></property>
+<property name="text"><string>Manicure</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc6_name{color:#3a2330;font-size:19px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc6_dur">
+<property name="geometry"><rect><x>122</x><y>689</y><width>250</width><height>24</height></rect></property>
+<property name="text"><string>🕒 30 mnt</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc6_dur{color:#6e5b62;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="ov_svc6_price">
+<property name="geometry"><rect><x>122</x><y>715</y><width>250</width><height>32</height></rect></property>
+<property name="text"><string>Rp 95.000</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#ov_svc6_price{color:#4a1d3a;font-size:24px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="lySumPanel">
+<property name="geometry"><rect><x>1012</x><y>274</y><width>378</width><height>482</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lySumPanel{background-color:#ffffff;border:1px solid #efe0d9;border-radius:26px;}</string></property>
+<widget class="QLabel" name="lySum_title">
+<property name="geometry"><rect><x>36</x><y>12</y><width>306</width><height>44</height></rect></property>
+<property name="text"><string>Ringkasan Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_title{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_layananCap">
+<property name="geometry"><rect><x>36</x><y>68</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_layananCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_layanan">
+<property name="geometry"><rect><x>130</x><y>68</y><width>234</width><height>44</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_layanan{color:#2b1a22;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="lySum_div_layanan">
+<property name="geometry"><rect><x>36</x><y>101</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lySum_div_layanan{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_durasiCap">
+<property name="geometry"><rect><x>36</x><y>128</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Durasi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_durasiCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_durasi">
+<property name="geometry"><rect><x>130</x><y>128</y><width>234</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_durasi{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="lySum_div_durasi">
+<property name="geometry"><rect><x>36</x><y>161</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lySum_div_durasi{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_sesiCap">
+<property name="geometry"><rect><x>36</x><y>170</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Sesi yang dibutuhkan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_sesiCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_sesi">
+<property name="geometry"><rect><x>130</x><y>170</y><width>234</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_sesi{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="lySum_div_sesi">
+<property name="geometry"><rect><x>36</x><y>203</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#lySum_div_sesi{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_totalCap">
+<property name="geometry"><rect><x>36</x><y>322</y><width>100</width><height>30</height></rect></property>
+<property name="text"><string>Total</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_totalCap{color:#6e5b62;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_total">
+<property name="geometry"><rect><x>130</x><y>312</y><width>234</width><height>44</height></rect></property>
+<property name="text"><string>Rp 0</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_total{color:#3a2330;font-size:28px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lySum_note">
+<property name="geometry"><rect><x>30</x><y>372</y><width>318</width><height>38</height></rect></property>
+<property name="text"><string>Durasi dibulatkan ke sesi 1 jam. Kamu memakai 1 dari 3 kuota di setiap sesi.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#lySum_note{color:#6e5b62;font-size:12px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnLyLanjut">
+<property name="geometry"><rect><x>58</x><y>410</y><width>260</width><height>52</height></rect></property>
+<property name="text"><string>Pilih jadwal</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnLyLanjut{background-color:#4a1d3a;color:#ffffff;border:none;border-radius:26px;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnLyLanjut:hover{background-color:#5f2c49;}QPushButton#btnLyLanjut:disabled{background-color:#bba7b1;}</string></property>
+</widget>
+</widget>
+</widget>
+<widget class="QWidget" name="pageJadwal">
+<property name="styleSheet"><string notr="true">QWidget#pageJadwal{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="lblJdTitle">
+<property name="geometry"><rect><x>104</x><y>85</y><width>800</width><height>76</height></rect></property>
+<property name="text"><string>Pilih jadwal</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdTitle{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJdSub">
+<property name="geometry"><rect><x>104</x><y>160</y><width>800</width><height>40</height></rect></property>
+<property name="text"><string>Pilih tanggal dan jam mulai.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdSub{color:#2b1a22;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="jdLine0">
+<property name="geometry"><rect><x>219</x><y>231</y><width>98</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdLine0{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QFrame" name="jdLine1">
+<property name="geometry"><rect><x>496</x><y>231</y><width>93</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdLine1{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QFrame" name="jdLine2">
+<property name="geometry"><rect><x>742</x><y>231</y><width>107</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdLine2{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdCircle0">
+<property name="geometry"><rect><x>102</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>1</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdCircle0{color:#ffffff;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#4a1d3a;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdStepTxt0">
+<property name="geometry"><rect><x>139</x><y>217</y><width>94</width><height>30</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdStepTxt0{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdCircle1">
+<property name="geometry"><rect><x>327</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>2</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdCircle1{color:#ffffff;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#4a1d3a;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdStepTxt1">
+<property name="geometry"><rect><x>368</x><y>217</y><width>142</width><height>30</height></rect></property>
+<property name="text"><string>Tanggal &amp; sesi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdStepTxt1{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdCircle2">
+<property name="geometry"><rect><x>599</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>3</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdCircle2{color:#4a1d3a;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdStepTxt2">
+<property name="geometry"><rect><x>638</x><y>217</y><width>118</width><height>30</height></rect></property>
+<property name="text"><string>Pembayaran</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdStepTxt2{color:#7b6670;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdCircle3">
+<property name="geometry"><rect><x>859</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>4</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdCircle3{color:#4a1d3a;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdStepTxt3">
+<property name="geometry"><rect><x>897</x><y>217</y><width>146</width><height>30</height></rect></property>
+<property name="text"><string>Nomor antrean</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdStepTxt3{color:#7b6670;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSvcCard">
+<property name="geometry"><rect><x>117</x><y>273</y><width>745</width><height>92</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSvcCard{background-color:#ffffff;border:1px solid #8a3b5a;border-radius:16px;}</string></property>
+<widget class="QLabel" name="icoJdSvc">
+<property name="geometry"><rect><x>22</x><y>24</y><width>44</width><height>44</height></rect></property>
+<property name="text"><string>✂</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoJdSvc{color:#4a1d3a;font-size:20px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJdSvcCap">
+<property name="geometry"><rect><x>84</x><y>10</y><width>400</width><height>20</height></rect></property>
+<property name="text"><string>LAYANAN DIPILIH</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdSvcCap{color:#7a2f4f;font-size:12px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;letter-spacing:1px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSvcName">
+<property name="geometry"><rect><x>84</x><y>30</y><width>560</width><height>26</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSvcName{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSvcSub">
+<property name="geometry"><rect><x>84</x><y>56</y><width>560</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSvcSub{color:#6e5b62;font-size:13px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnUbahLayanan">
+<property name="geometry"><rect><x>604</x><y>28</y><width>120</width><height>36</height></rect></property>
+<property name="text"><string>Ubah layanan</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnUbahLayanan{background-color:#ffffff;color:#4a1d3a;border:2px solid #4a1d3a;border-radius:18px;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnUbahLayanan:hover{background-color:#f6e9e4;}</string></property>
+</widget>
+</widget>
+<widget class="QLabel" name="lblJdTanggal">
+<property name="geometry"><rect><x>103</x><y>376</y><width>400</width><height>36</height></rect></property>
+<property name="text"><string>Pilih tanggal</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdTanggal{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate0">
+<property name="geometry"><rect><x>103</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate0{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate0:hover{border:1px solid #c9a3b0;}QPushButton#jdDate0:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate1">
+<property name="geometry"><rect><x>199</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate1{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate1:hover{border:1px solid #c9a3b0;}QPushButton#jdDate1:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate2">
+<property name="geometry"><rect><x>295</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate2{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate2:hover{border:1px solid #c9a3b0;}QPushButton#jdDate2:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate3">
+<property name="geometry"><rect><x>391</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate3{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate3:hover{border:1px solid #c9a3b0;}QPushButton#jdDate3:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate4">
+<property name="geometry"><rect><x>487</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate4{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate4:hover{border:1px solid #c9a3b0;}QPushButton#jdDate4:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate5">
+<property name="geometry"><rect><x>583</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate5{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate5:hover{border:1px solid #c9a3b0;}QPushButton#jdDate5:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdDate6">
+<property name="geometry"><rect><x>679</x><y>431</y><width>82</width><height>82</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdDate6{background-color:#ffffff;border:1px solid #eadad3;border-radius:16px;font-size:19px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdDate6:hover{border:1px solid #c9a3b0;}QPushButton#jdDate6:checked{background-color:#4a1d3a;border:1px solid #4a1d3a;color:#ffffff;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJdJam">
+<property name="geometry"><rect><x>103</x><y>538</y><width>400</width><height>36</height></rect></property>
+<property name="text"><string>Pilih jam mulai</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdJam{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJdNote">
+<property name="geometry"><rect><x>485</x><y>555</y><width>560</width><height>24</height></rect></property>
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdNote{color:#6e5b62;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_9">
+<property name="geometry"><rect><x>103</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>09</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_9{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_10">
+<property name="geometry"><rect><x>180</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>10</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_10{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_11">
+<property name="geometry"><rect><x>257</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>11</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_11{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_13">
+<property name="geometry"><rect><x>362</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>13</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_13{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_14">
+<property name="geometry"><rect><x>440</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>14</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_14{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_15">
+<property name="geometry"><rect><x>518</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>15</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_15{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_16">
+<property name="geometry"><rect><x>596</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>16</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_16{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_17">
+<property name="geometry"><rect><x>674</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>17</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_17{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_19">
+<property name="geometry"><rect><x>772</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>19</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_19{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdHour_20">
+<property name="geometry"><rect><x>850</x><y>588</y><width>60</width><height>38</height></rect></property>
+<property name="text"><string>20</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdHour_20{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ffffff;border:1px solid #eadad3;border-radius:10px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJdIst1">
+<property name="geometry"><rect><x>326</x><y>588</y><width>34</width><height>38</height></rect></property>
+<property name="text"><string>ist.</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdIst1{color:#6e5b62;font-size:13px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJdIst2">
+<property name="geometry"><rect><x>736</x><y>588</y><width>34</width><height>38</height></rect></property>
+<property name="text"><string>ist.</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJdIst2{color:#6e5b62;font-size:13px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot0">
+<property name="geometry"><rect><x>103</x><y>654</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot0{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot0:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot0:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot0:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot1">
+<property name="geometry"><rect><x>357</x><y>654</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot1{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot1:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot1:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot1:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot2">
+<property name="geometry"><rect><x>611</x><y>654</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot2{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot2:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot2:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot2:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot3">
+<property name="geometry"><rect><x>103</x><y>738</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot3{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot3:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot3:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot3:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot4">
+<property name="geometry"><rect><x>357</x><y>738</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot4{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot4:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot4:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot4:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot5">
+<property name="geometry"><rect><x>611</x><y>738</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot5{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot5:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot5:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot5:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot6">
+<property name="geometry"><rect><x>103</x><y>822</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot6{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot6:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot6:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot6:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot7">
+<property name="geometry"><rect><x>357</x><y>822</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot7{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot7:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot7:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot7:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot8">
+<property name="geometry"><rect><x>611</x><y>822</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot8{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot8:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot8:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot8:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QPushButton" name="jdSlot9">
+<property name="geometry"><rect><x>865</x><y>822</y><width>240</width><height>70</height></rect></property>
+<property name="text"><string></string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QPushButton#jdSlot9{background-color:#ffffff;border:1px solid #eadad3;border-radius:14px;text-align:left;padding-left:16px;font-size:16px;font-family:"Segoe UI","Poppins","Arial",sans-serif;color:#2b1a22;}QPushButton#jdSlot9:hover{border:1px solid #c9a3b0;}QPushButton#jdSlot9:checked{background-color:#fdeee8;border:2px solid #7a2f4f;}QPushButton#jdSlot9:disabled{background-color:#f6efec;color:#b6a6ab;border:1px solid #efe4df;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSumPanel">
+<property name="geometry"><rect><x>1012</x><y>274</y><width>378</width><height>482</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSumPanel{background-color:#ffffff;border:1px solid #efe0d9;border-radius:26px;}</string></property>
+<widget class="QLabel" name="jdSum_title">
+<property name="geometry"><rect><x>36</x><y>12</y><width>306</width><height>44</height></rect></property>
+<property name="text"><string>Ringkasan Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_title{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_layananCap">
+<property name="geometry"><rect><x>36</x><y>68</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_layananCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_layanan">
+<property name="geometry"><rect><x>130</x><y>68</y><width>234</width><height>44</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_layanan{color:#2b1a22;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSum_div_layanan">
+<property name="geometry"><rect><x>36</x><y>101</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSum_div_layanan{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_durasiCap">
+<property name="geometry"><rect><x>36</x><y>112</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Durasi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_durasiCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_durasi">
+<property name="geometry"><rect><x>130</x><y>112</y><width>234</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_durasi{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSum_div_durasi">
+<property name="geometry"><rect><x>36</x><y>145</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSum_div_durasi{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_sesiCap">
+<property name="geometry"><rect><x>36</x><y>154</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Sesi yang dibutuhkan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_sesiCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_sesi">
+<property name="geometry"><rect><x>130</x><y>154</y><width>234</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_sesi{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSum_div_sesi">
+<property name="geometry"><rect><x>36</x><y>187</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSum_div_sesi{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_tanggalCap">
+<property name="geometry"><rect><x>36</x><y>196</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Tanggal</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_tanggalCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_tanggal">
+<property name="geometry"><rect><x>130</x><y>196</y><width>234</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_tanggal{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSum_div_tanggal">
+<property name="geometry"><rect><x>36</x><y>229</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSum_div_tanggal{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_jamCap">
+<property name="geometry"><rect><x>36</x><y>238</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Jam</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_jamCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_jam">
+<property name="geometry"><rect><x>130</x><y>238</y><width>234</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_jam{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="jdSum_div_jam">
+<property name="geometry"><rect><x>36</x><y>271</y><width>306</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#jdSum_div_jam{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_totalCap">
+<property name="geometry"><rect><x>36</x><y>322</y><width>100</width><height>30</height></rect></property>
+<property name="text"><string>Total</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_totalCap{color:#6e5b62;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_total">
+<property name="geometry"><rect><x>130</x><y>312</y><width>234</width><height>44</height></rect></property>
+<property name="text"><string>Rp 0</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_total{color:#3a2330;font-size:28px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="jdSum_note">
+<property name="geometry"><rect><x>30</x><y>372</y><width>318</width><height>38</height></rect></property>
+<property name="text"><string>Durasi dibulatkan ke sesi 1 jam. Kamu memakai 1 dari 3 kuota di setiap sesi.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#jdSum_note{color:#6e5b62;font-size:12px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnJdLanjut">
+<property name="geometry"><rect><x>58</x><y>410</y><width>260</width><height>52</height></rect></property>
+<property name="text"><string>Lanjut ke pembayaran</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnJdLanjut{background-color:#4a1d3a;color:#ffffff;border:none;border-radius:26px;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnJdLanjut:hover{background-color:#5f2c49;}QPushButton#btnJdLanjut:disabled{background-color:#bba7b1;}</string></property>
+</widget>
+</widget>
+</widget>
+<widget class="QWidget" name="pagePembayaran">
+<property name="styleSheet"><string notr="true">QWidget#pagePembayaran{background-color:#f9ede9;}</string></property>
+<widget class="QLabel" name="lblPbTitle">
+<property name="geometry"><rect><x>104</x><y>85</y><width>800</width><height>76</height></rect></property>
+<property name="text"><string>Pembayaran</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPbTitle{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPbSub">
+<property name="geometry"><rect><x>104</x><y>160</y><width>800</width><height>40</height></rect></property>
+<property name="text"><string>Pindai QRIS untuk membayar janji temumu.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPbSub{color:#2b1a22;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="pbLine0">
+<property name="geometry"><rect><x>219</x><y>231</y><width>98</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbLine0{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QFrame" name="pbLine1">
+<property name="geometry"><rect><x>496</x><y>231</y><width>93</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbLine1{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QFrame" name="pbLine2">
+<property name="geometry"><rect><x>742</x><y>231</y><width>107</width><height>2</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbLine2{background-color:#d9c3bb;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="pbCircle0">
+<property name="geometry"><rect><x>102</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>1</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbCircle0{color:#ffffff;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#4a1d3a;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbStepTxt0">
+<property name="geometry"><rect><x>139</x><y>217</y><width>94</width><height>30</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbStepTxt0{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbCircle1">
+<property name="geometry"><rect><x>327</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>2</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbCircle1{color:#ffffff;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#4a1d3a;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbStepTxt1">
+<property name="geometry"><rect><x>368</x><y>217</y><width>142</width><height>30</height></rect></property>
+<property name="text"><string>Tanggal &amp; sesi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbStepTxt1{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbCircle2">
+<property name="geometry"><rect><x>599</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>3</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbCircle2{color:#ffffff;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#4a1d3a;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbStepTxt2">
+<property name="geometry"><rect><x>638</x><y>217</y><width>118</width><height>30</height></rect></property>
+<property name="text"><string>Pembayaran</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbStepTxt2{color:#2b1a22;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbCircle3">
+<property name="geometry"><rect><x>859</x><y>217</y><width>30</width><height>30</height></rect></property>
+<property name="text"><string>4</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbCircle3{color:#4a1d3a;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#ecd0c4;border-radius:15px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="pbStepTxt3">
+<property name="geometry"><rect><x>897</x><y>217</y><width>146</width><height>30</height></rect></property>
+<property name="text"><string>Nomor antrean</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbStepTxt3{color:#7b6670;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QFrame" name="pbCard">
+<property name="geometry"><rect><x>104</x><y>330</y><width>742</width><height>441</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbCard{background-color:#ffffff;border:1px solid #efe0d9;border-radius:28px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPbCaption">
+<property name="geometry"><rect><x>104</x><y>360</y><width>742</width><height>24</height></rect></property>
+<property name="text"><string>BAYAR DENGAN QRIS</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPbCaption{color:#9b2f4a;font-size:13px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;letter-spacing:1px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPbQr">
+<property name="geometry"><rect><x>346</x><y>392</y><width>257</width><height>257</height></rect></property>
+<property name="text"><string>QRIS</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPbQr{color:#6e5b62;font-size:18px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#f6eee9;border:6px solid #f1e3dc;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPbAmount">
+<property name="geometry"><rect><x>104</x><y>668</y><width>742</width><height>62</height></rect></property>
+<property name="text"><string>Rp 0</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPbAmount{color:#3a2330;font-size:44px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="pbSumPanel">
+<property name="geometry"><rect><x>1015</x><y>330</y><width>359</width><height>366</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbSumPanel{background-color:#ffffff;border:1px solid #efe0d9;border-radius:26px;}</string></property>
+<widget class="QLabel" name="pbSum_title">
+<property name="geometry"><rect><x>36</x><y>12</y><width>287</width><height>44</height></rect></property>
+<property name="text"><string>Ringkasan janji</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_title{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="pbSum_tanggalCap">
+<property name="geometry"><rect><x>36</x><y>72</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Tanggal</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_tanggalCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="pbSum_tanggal">
+<property name="geometry"><rect><x>130</x><y>72</y><width>206</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_tanggal{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="pbSum_div_tanggal">
+<property name="geometry"><rect><x>36</x><y>105</y><width>287</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbSum_div_tanggal{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="pbSum_sesiCap">
+<property name="geometry"><rect><x>36</x><y>114</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Sesi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_sesiCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="pbSum_sesi">
+<property name="geometry"><rect><x>130</x><y>114</y><width>206</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_sesi{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="pbSum_div_sesi">
+<property name="geometry"><rect><x>36</x><y>147</y><width>287</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbSum_div_sesi{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="pbSum_layananCap">
+<property name="geometry"><rect><x>36</x><y>156</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_layananCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="pbSum_layanan">
+<property name="geometry"><rect><x>130</x><y>156</y><width>206</width><height>44</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#pbSum_layanan{color:#2b1a22;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="pbSum_div_layanan">
+<property name="geometry"><rect><x>36</x><y>189</y><width>287</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pbSum_div_layanan{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnPbBayar">
+<property name="geometry"><rect><x>50</x><y>235</y><width>260</width><height>56</height></rect></property>
+<property name="text"><string>Saya sudah bayar</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnPbBayar{background-color:#4a1d3a;color:#ffffff;border:none;border-radius:28px;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnPbBayar:hover{background-color:#5f2c49;}QPushButton#btnPbBayar:disabled{background-color:#bba7b1;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnPbSelesai">
+<property name="geometry"><rect><x>50</x><y>302</y><width>260</width><height>56</height></rect></property>
+<property name="text"><string>Selesai</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnPbSelesai{background-color:#ffffff;color:#4a1d3a;border:2px solid #4a1d3a;border-radius:28px;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnPbSelesai:hover{background-color:#f6e9e4;}</string></property>
+</widget>
+</widget>
+</widget>
+<widget class="QWidget" name="pageBerhasil">
+<property name="styleSheet"><string notr="true">QWidget#pageBerhasil{background-color:#f9ede9;}</string></property>
+<widget class="QFrame" name="bhCard">
+<property name="geometry"><rect><x>150</x><y>210</y><width>560</width><height>598</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#bhCard{background-color:#ffffff;border:1px solid #efe0d9;border-radius:28px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblBhTitle">
+<property name="geometry"><rect><x>150</x><y>283</y><width>560</width><height>60</height></rect></property>
+<property name="text"><string>Pembayaran Berhasil</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblBhTitle{color:#2b1a22;font-size:36px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lblBhCheck">
+<property name="geometry"><rect><x>302</x><y>437</y><width>258</width><height>258</height></rect></property>
+<property name="text"><string>✓</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblBhCheck{color:#5d4552;font-size:130px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:#f5ebe6;border-radius:70px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QFrame" name="bhSumPanel">
+<property name="geometry"><rect><x>890</x><y>335</y><width>359</width><height>367</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#bhSumPanel{background-color:#ffffff;border:1px solid #efe0d9;border-radius:26px;}</string></property>
+<widget class="QLabel" name="bhSum_title">
+<property name="geometry"><rect><x>36</x><y>12</y><width>287</width><height>44</height></rect></property>
+<property name="text"><string>Ringkasan janji</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_title{color:#3a2330;font-size:26px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="bhSum_tanggalCap">
+<property name="geometry"><rect><x>36</x><y>72</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Tanggal</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_tanggalCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="bhSum_tanggal">
+<property name="geometry"><rect><x>130</x><y>72</y><width>206</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_tanggal{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="bhSum_div_tanggal">
+<property name="geometry"><rect><x>36</x><y>105</y><width>287</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#bhSum_div_tanggal{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="bhSum_sesiCap">
+<property name="geometry"><rect><x>36</x><y>114</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Sesi</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_sesiCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="bhSum_sesi">
+<property name="geometry"><rect><x>130</x><y>114</y><width>206</width><height>24</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_sesi{color:#2b1a22;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="bhSum_div_sesi">
+<property name="geometry"><rect><x>36</x><y>147</y><width>287</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#bhSum_div_sesi{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="bhSum_layananCap">
+<property name="geometry"><rect><x>36</x><y>156</y><width>170</width><height>24</height></rect></property>
+<property name="text"><string>Layanan</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_layananCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="bhSum_layanan">
+<property name="geometry"><rect><x>130</x><y>156</y><width>206</width><height>44</height></rect></property>
+<property name="text"><string>-</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignTop</set></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLabel#bhSum_layanan{color:#2b1a22;font-size:14px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;font-weight:500;}</string></property>
+</widget>
+<widget class="QFrame" name="bhSum_div_layanan">
+<property name="geometry"><rect><x>36</x><y>189</y><width>287</width><height>1</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#bhSum_div_layanan{background-color:#eee3de;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblBhAntreanCap">
+<property name="geometry"><rect><x>0</x><y>205</y><width>359</width><height>24</height></rect></property>
+<property name="text"><string>NOMOR ANTREAN</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblBhAntreanCap{color:#6e5b62;font-size:15px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;letter-spacing:2px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblBhAntrean">
+<property name="geometry"><rect><x>0</x><y>228</y><width>359</width><height>70</height></rect></property>
+<property name="text"><string>A-01</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblBhAntrean{color:#4a1d3a;font-size:54px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnBhProfil">
+<property name="geometry"><rect><x>50</x><y>306</y><width>260</width><height>48</height></rect></property>
+<property name="text"><string>Lihat Profil</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnBhProfil{background-color:#4a1d3a;color:#ffffff;border:none;border-radius:24px;font-size:17px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnBhProfil:hover{background-color:#5f2c49;}QPushButton#btnBhProfil:disabled{background-color:#bba7b1;}</string></property>
+</widget>
+</widget>
+</widget>
+<widget class="QWidget" name="pageProfil">
+<property name="styleSheet"><string notr="true">QWidget#pageProfil{background-color:#f9ede9;}</string></property>
+<widget class="QFrame" name="pfCard">
+<property name="geometry"><rect><x>185</x><y>165</y><width>1068</width><height>550</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pfCard{background-color:#fbf3ee;border:1px solid #efdcd3;border-radius:40px;}</string></property>
+</widget>
+<widget class="QLabel" name="icoProfil">
+<property name="geometry"><rect><x>36</x><y>102</y><width>52</width><height>52</height></rect></property>
+<property name="text"><string>👤</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoProfil{color:#2b1a22;font-size:24px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;border:3px solid #3a2330;border-radius:26px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPfTitle">
+<property name="geometry"><rect><x>100</x><y>92</y><width>500</width><height>80</height></rect></property>
+<property name="text"><string>Profil</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPfTitle{color:#3a2330;font-size:56px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QFrame" name="pfPanel">
+<property name="geometry"><rect><x>209</x><y>193</y><width>429</width><height>497</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#pfPanel{background-color:#45222f;border:none;border-radius:40px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPfLogo">
+<property name="geometry"><rect><x>209</x><y>376</y><width>429</width><height>100</height></rect></property>
+<property name="text"><string>LUMEA</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPfLogo{color:#f5e6dc;font-size:70px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPfLogoSub">
+<property name="geometry"><rect><x>209</x><y>462</y><width>429</width><height>24</height></rect></property>
+<property name="text"><string>beauty and hair studio</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPfLogoSub{color:#f5e6dc;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;letter-spacing:5px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblPfLogoSalon">
+<property name="geometry"><rect><x>209</x><y>484</y><width>429</width><height>24</height></rect></property>
+<property name="text"><string>salon</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblPfLogoSalon{color:#f5e6dc;font-size:15px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;letter-spacing:8px;}</string></property>
+</widget>
+<widget class="QLineEdit" name="inPfNama">
+<property name="geometry"><rect><x>720</x><y>286</y><width>473</width><height>61</height></rect></property>
+<property name="placeholderText"><string>Nama Lengkap</string></property>
+<property name="readOnly"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLineEdit#inPfNama{background-color:#ffffff;border:1px solid #eadad3;border-radius:30px;padding-left:66px;padding-right:20px;font-size:19px;color:#2b1a22;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QLineEdit#inPfNama:focus{border:1px solid #8a3b5a;}</string></property>
+</widget>
+<widget class="QLabel" name="icoPfNama">
+<property name="geometry"><rect><x>740</x><y>300</y><width>34</width><height>34</height></rect></property>
+<property name="text"><string>👤</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoPfNama{color:#4a1d3a;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLineEdit" name="inPfEmail">
+<property name="geometry"><rect><x>720</x><y>395</y><width>473</width><height>61</height></rect></property>
+<property name="placeholderText"><string>Email</string></property>
+<property name="readOnly"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLineEdit#inPfEmail{background-color:#ffffff;border:1px solid #eadad3;border-radius:30px;padding-left:66px;padding-right:20px;font-size:19px;color:#2b1a22;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QLineEdit#inPfEmail:focus{border:1px solid #8a3b5a;}</string></property>
+</widget>
+<widget class="QLabel" name="icoPfEmail">
+<property name="geometry"><rect><x>740</x><y>409</y><width>34</width><height>34</height></rect></property>
+<property name="text"><string>✉</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoPfEmail{color:#4a1d3a;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLineEdit" name="inPfHp">
+<property name="geometry"><rect><x>720</x><y>504</y><width>473</width><height>61</height></rect></property>
+<property name="placeholderText"><string>Nomor HP</string></property>
+<property name="readOnly"><bool>true</bool></property>
+<property name="styleSheet"><string notr="true">QLineEdit#inPfHp{background-color:#ffffff;border:1px solid #eadad3;border-radius:30px;padding-left:66px;padding-right:20px;font-size:19px;color:#2b1a22;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QLineEdit#inPfHp:focus{border:1px solid #8a3b5a;}</string></property>
+</widget>
+<widget class="QLabel" name="icoPfHp">
+<property name="geometry"><rect><x>740</x><y>518</y><width>34</width><height>34</height></rect></property>
+<property name="text"><string>📞</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#icoPfHp{color:#4a1d3a;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnLogout">
+<property name="geometry"><rect><x>720</x><y>613</y><width>473</width><height>61</height></rect></property>
+<property name="text"><string>Logout</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnLogout{background-color:#4a1d3a;color:#ffffff;border:none;border-radius:30px;font-size:28px;font-family:"Segoe UI","Poppins","Arial",sans-serif;}QPushButton#btnLogout:hover{background-color:#5f2c49;}QPushButton#btnLogout:disabled{background-color:#bba7b1;}</string></property>
+</widget>
+<widget class="QFrame" name="janjiCard">
+<property name="geometry"><rect><x>185</x><y>753</y><width>1068</width><height>163</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#janjiCard{background-color:#ebd3ca;border:none;border-radius:30px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJanjiTitle">
+<property name="geometry"><rect><x>207</x><y>781</y><width>500</width><height>34</height></rect></property>
+<property name="text"><string>JANJI AKTIF</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJanjiTitle{color:#2b1a22;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;letter-spacing:1px;font-weight:bold;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJanjiWaktu">
+<property name="geometry"><rect><x>207</x><y>813</y><width>840</width><height>46</height></rect></property>
+<property name="text"><string>Belum ada janji aktif</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJanjiWaktu{color:#2b1a22;font-size:32px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblJanjiLayanan">
+<property name="geometry"><rect><x>207</x><y>858</y><width>840</width><height>34</height></rect></property>
+<property name="text"><string>Buat janji lewat menu Appointment.</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblJanjiLayanan{color:#2b1a22;font-size:22px;font-family:"Segoe UI","Poppins","Arial",sans-serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblAntreanCap">
+<property name="geometry"><rect><x>1060</x><y>775</y><width>170</width><height>30</height></rect></property>
+<property name="text"><string>ANTREAN</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblAntreanCap{color:#2b1a22;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblAntreanNo">
+<property name="geometry"><rect><x>1060</x><y>806</y><width>170</width><height>80</height></rect></property>
+<property name="text"><string>—</string></property>
+<property name="alignment"><set>Qt::AlignCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblAntreanNo{color:#2b1a22;font-size:62px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+</widget>
+</widget>
+<widget class="QFrame" name="navbar">
+<property name="geometry"><rect><x>0</x><y>0</y><width>1440</width><height>82</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#navbar{background-color:#4a1d3a;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblLogo">
+<property name="geometry"><rect><x>66</x><y>6</y><width>160</width><height>52</height></rect></property>
+<property name="text"><string>LUMEA</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLogo{color:#f5e6dc;font-size:38px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblLogoSub">
+<property name="geometry"><rect><x>72</x><y>50</y><width>150</width><height>16</height></rect></property>
+<property name="text"><string>beauty and hair studio</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblLogoSub{color:#f5e6dc;font-size:9px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnNavBeranda">
+<property name="geometry"><rect><x>630</x><y>16</y><width>120</width><height>50</height></rect></property>
+<property name="text"><string>Beranda</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnNavBeranda{color:#f5e6dc;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;border:none;border-bottom:2px solid transparent;}QPushButton#btnNavBeranda:hover{border-bottom:2px solid #c9a3b0;}QPushButton#btnNavBeranda[active="true"]{border-bottom:2px solid #f5e6dc;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnNavAppointment">
+<property name="geometry"><rect><x>830</x><y>16</y><width>170</width><height>50</height></rect></property>
+<property name="text"><string>Appointment</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnNavAppointment{color:#f5e6dc;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;border:none;border-bottom:2px solid transparent;}QPushButton#btnNavAppointment:hover{border-bottom:2px solid #c9a3b0;}QPushButton#btnNavAppointment[active="true"]{border-bottom:2px solid #f5e6dc;}</string></property>
+</widget>
+<widget class="QPushButton" name="btnNavProfil">
+<property name="geometry"><rect><x>1060</x><y>16</y><width>100</width><height>50</height></rect></property>
+<property name="text"><string>Profil</string></property>
+<property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+<property name="styleSheet"><string notr="true">QPushButton#btnNavProfil{color:#f5e6dc;font-size:22px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;border:none;border-bottom:2px solid transparent;}QPushButton#btnNavProfil:hover{border-bottom:2px solid #c9a3b0;}QPushButton#btnNavProfil[active="true"]{border-bottom:2px solid #f5e6dc;}</string></property>
+</widget>
+<widget class="QFrame" name="footer">
+<property name="geometry"><rect><x>0</x><y>947</y><width>1440</width><height>77</height></rect></property>
+<property name="styleSheet"><string notr="true">QFrame#footer{background-color:#4a1d3a;border:none;border-radius:0px;}</string></property>
+</widget>
+<widget class="QLabel" name="lblFooterLeft">
+<property name="geometry"><rect><x>140</x><y>967</y><width>500</width><height>40</height></rect></property>
+<property name="text"><string>LUMEA Beauty &amp; Hair Studio Salon</string></property>
+<property name="alignment"><set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblFooterLeft{color:#f5e6dc;font-size:18px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+<widget class="QLabel" name="lblFooterRight">
+<property name="geometry"><rect><x>760</x><y>967</y><width>650</width><height>40</height></rect></property>
+<property name="text"><string>JL. Sawunggaling baru, no 14  . Buka 09.00 - 21.00</string></property>
+<property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+<property name="styleSheet"><string notr="true">QLabel#lblFooterRight{color:#f5e6dc;font-size:18px;font-family:"Playfair Display","Georgia","Times New Roman",serif;background:transparent;}</string></property>
+</widget>
+</widget>
+<resources/>
+<connections/>
+</ui>
